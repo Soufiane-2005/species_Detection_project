@@ -1,0 +1,10 @@
+tensorflow-cpu
+tensorflow-datasets 
+pillow 
+numpy 
+streamlit 
+matplotlib
+scikit-learn
+
+
+
